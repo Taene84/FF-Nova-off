@@ -1,4 +1,4 @@
-To remove the padlock on browser.nova.enabled and toggle it freely in about:config, you can use Firefox's AutoConfig feature: 
+To remove the padlock on browser.nova.enabled and toggle it freely in about:config, you can use Firefox's AutoConfig feature:
 
 1. Download the file named autoconfig.js and save it to C:\Program Files\Mozilla Firefox\defaults\pref\
 
