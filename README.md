@@ -2,7 +2,7 @@ To remove the padlock on browser.nova.enabled and toggle it freely in about:conf
 
 1. Download the file named autoconfig.js and save it to C:\Program Files\Mozilla Firefox\defaults\pref\
 
-2.Download mozilla.cfg and save it to: C:\Program Files\Mozilla Firefox\
+2. Download mozilla.cfg and save it to: C:\Program Files\Mozilla Firefox\
 
 Close all Firefox windows completely and reopen the browser. 
 The padlock icon will be gone and the toggle button (⇄) will appear on the right. 
